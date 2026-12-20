@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block title %}Not found — Orbit{% endblock %}{% block content %}<div class="panel empty-state"><div>✳</div><h1>Looks like this planet is empty.</h1><p>We couldn't find the page you were looking for.</p><a class="btn primary" href="{{ url_for('feed') if session.get('user_id') else url_for('index') }}">Back to Orbit ↗</a></div>{% endblock %}
